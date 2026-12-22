@@ -1,0 +1,14 @@
+# Build output
+build/
+/capi
+*.dSYM/
+*.o
+*.a
+
+# Editor and tooling
+.idea/
+.cache/
+compile_commands.json
+
+# macOS
+.DS_Store
